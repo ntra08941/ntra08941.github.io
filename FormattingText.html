@@ -1,38 +1,84 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Formatting Text</title>
+  <meta charset="UTF-8">
+  <title>Book List</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      margin: 0;
+      color: #222;
+    }
+
+    .top-bar {
+      height: 16px;
+      background: #222;
+      margin-top: 50px;
+    }
+
+    .course-title {
+      text-align: right;
+      margin: 46px 0 18px;
+      font-family: Arial, sans-serif;
+    }
+
+    .book-box {
+      width: 480px;
+      margin: 0 auto;
+      padding: 18px 16px;
+      border: 7px ridge #e4776d;
+      outline: 1px solid #222;
+      line-height: 1.35;
+    }
+
+    h3 {
+      color: red;
+      font-size: 16px;
+      margin: 0 0 16px;
+    }
+
+    .category {
+      margin-bottom: 18px;
+    }
+
+    .caption {
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 18px;
+    }
+  </style>
 </head>
-
 <body>
+  <div class="top-bar"></div>
 
-    <h3 style="color:red">Kids Category</h3>
+  <p class="course-title">Web Design and Development</p>
 
-    <p>
-        <i><u>Where the Wild Things Are</u></i><br>
-        <i>Bread and Jam for Frances</i><br>
-        <i>Goodnight Moon</i>
-    </p>
+  <main class="book-box">
+    <section class="category">
+      <h3>Kids Category</h3>
+      <div><em>Where the Wild Things Are</em></div>
+      <div><u>Bread and Jam for Frances</u></div>
+      <div><em>Goodnight Moon</em></div>
+    </section>
 
-    <h3 style="color:red">Software Category</h3>
+    <section class="category">
+      <h3>Software Category</h3>
+      <div>The Everything Computer Book</div>
+      <div>Easy PC's</div>
+      <div>PCs for Dummies</div>
+    </section>
 
-    <p>
-        The Everything Computer Book<br>
-        Easy PC's<br>
-        PCs for Dummies
-    </p>
+    <section class="category">
+      <h3>Engineering Category</h3>
+      <div><del>Civil Engineering Reference Manual</del></div>
+      <div><del>Software Development For Engineers</del></div>
+      <div><del>Perry's Chemical Engineer's Handbook</del></div>
+    </section>
 
-    <h3 style="color:red">Engineering Category</h3>
+    <div>Click Here to View the Book List</div>
+  </main>
 
-    <p>
-        <del>Civil Engineering Reference Manual</del><br>
-        <del>Software Development For Engineers</del><br>
-        <del>Perry's Chemical Engineer's Handbook</del>
-    </p>
-
-    <p>Click Here to View the Book List</p>
-
+  <p class="caption">Figure 3.8</p>
 </body>
 </html>
