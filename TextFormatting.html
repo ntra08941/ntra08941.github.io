@@ -1,56 +1,39 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="utf-8">
-    <title>Text Formatting</title>
+    <meta charset="utf-8" />
+    <title>Text Formatting - Figure 3.9</title>
 </head>
-
 <body>
+    <div style="border: 3px solid #e62510; padding: 18px 26px; width: 520px; font-family: 'Times New Roman', serif;">
+        <h1 align="center" style="color: #4CE8F5; margin-top: 0; font-size: 32px;">Text Formatting</h1>
 
-    <div style="border:5px solid #CC7770;
-                padding:15px;
-                width: 500px;
-                margin:auto;">
-
-        <h2 style="color:turquoise; text-align:center">
-            Text Formatting
-        </h2>
-
-        <p>
-            <b><u style="color:blue">Chemical:</u></b>
-            <i>Axit Sulfuric:</i>
-            <span style="color:purple">
-                H<sub>2</sub>SO<sub>4</sub>
-            </span>
+        <p style="margin: 12px 0 8px 0;">
+            <b style="color: #3b47ea;"><u>Chemical:</u></b>
+            <i style="color: #111111;">Axit Sunfuric:</i>
+            <span style="color: #E35CE6;">H<sub>2</sub>SO<sub>4</sub></span>
         </p>
 
-        <p>
-            <b><u style="color:blue">Mathematic:</u></b>
-            <i>Equation:</i>
-            <span style="color:purple">
-                ax<sup>2</sup> + bx + c = 0
-            </span>
+        <p style="margin: 0 0 14px 0;">
+            <b style="color: #3b47ea;"><u>Mathematic:</u></b>
+            <i style="color: #111111;">Equation:</i>
+            <span style="color: #E35CE6;">ax<sup>2</sup> + bx + c = 0</span>
         </p>
 
-        <p>
-            <b><u style="color:blue">Technical:</u></b>
-            <span style="color:red">Print result:</span>
+        <p style="margin: 0 0 10px 0;">
+            <b style="color: #3b47ea;"><u>Technical:</u></b>
+            <span style="color: #cc0c0c;">Print result:</span>
         </p>
 
-        <pre>
-int num, res;
-printf("-------TEST THE NUMBER IS EVEN OR ODD--------");
+        <pre style="font-family: Consolas, 'Courier New', monospace; font-size: 13px; line-height: 1.45; margin: 0; color: #5A4A42;">int num, res;
+printf("<span style="color: #dc160f;">-------TEST THE NUMBER IS EVEN OR ODD---------</span>");
 printf("\nEnter a number :");
-scanf("%d",&num);
+scanf("<span style="color: #da1d16;">%d</span>", &amp;num);
 res = num % 2;
-if (res == 0)
+<span style="color: #d20700;">if</span> (res == 0)
     printf("The number is Even");
-else
-    printf("The number is Odd");
-        </pre>
-
+<span style="color:#d20700;">else</span>
+    printf("The number is Odd");</pre>
     </div>
-
 </body>
 </html>
